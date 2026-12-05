@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=600, height=600, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" sizes="192x192" href="https://raw.githubusercontent.com/snowlesswu/glasses-icon/main/icon.png">
+<link rel="icon" type="image/png" sizes="512x512" href="https://raw.githubusercontent.com/snowlesswu/glasses-icon/main/icon-512.png">
+<link rel="apple-touch-icon" sizes="192x192" href="https://raw.githubusercontent.com/snowlesswu/glasses-icon/main/icon.png">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>智能眼镜</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { background:#000; color:#fff; font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif; overflow:hidden; }
+  body { display:flex; align-items:center; justify-content:center; min-height:100vh; }
+  /* 镜片画布 600×600：黑色在眼镜上是透明的 */
+  #stage { width:100vw; height:100vh; max-width:600px; max-height:600px; position:relative; padding:36px 40px 28px; display:flex; flex-direction:column; background:#000; }
+  #conn { position:absolute; top:16px; right:20px; display:flex; align-items:center; gap:8px; font-size:17px; color:#9ad; }
+  #batt { position:absolute; top:16px; left:20px; font-size:17px; color:#9ad; }
+  #batt .low { color:#ff5252; font-weight:700; }
+  #dot { width:14px; height:14px; border-radius:50%; background:#f44336; box-shadow:0 0 8px #f44336; flex:none; }
+  #dot.ok { background:#00e676; box-shadow:0 0 8px #00e676; }
+  #card { flex:1; display:flex; flex-direction:column; justify-content:center; min-height:0; }
+  .kicker { font-size:20px; letter-spacing:3px; color:#4dd0e1; margin-bottom:10px; }
+  h1.title { font-size:46px; line-height:1.15; font-weight:700; margin-bottom:16px; word-wrap:break-word; }
+  .body { font-size:30px; line-height:1.4; color:#e8f4ff; word-wrap:break-word; white-space:pre-wrap; }
+  .footer { font-size:19px; color:#8fb8d8; margin-top:18px; }
+  ul.items { list-style:none; margin-top:6px; overflow:hidden; }
+  ul.items li { font-size:28px; line-height:1.3; padding:11px 14px; border-radius:10px; display:flex; justify-content:space-between; gap:16px; border:2px solid transparent; }
+  ul.items li .val { font-weight:700; white-space:nowrap; }
+  ul.items li.sel { border-color:#4dd0e1; background:rgba(77,208,225,.14); }
+  .st-ok   { color:#00e676; }
+  .st-due  { color:#ff5252; }
+  .st-warn { color:#ffb300; }
+  .st-info { color:#4dd0e1; }
+  .plate { font-size:58px; font-weight:800; letter-spacing:2px; color:#fff; }
+  .vehname { font-size:30px; color:#bfe3ff; margin:4px 0 14px; }
+  .roline { font-size:24px; color:#ffe082; margin-bottom:14px; }
+  .alertwrap { text-align:center; border:4px solid #ffb300; border-radius:18px; padding:34px 26px; }
+  .alertwrap .big { font-size:52px; font-weight:800; line-height:1.2; }
+  .idleclock { font-size:96px; font-weight:700; text-align:center; letter-spacing:2px; }
+  .idledate { font-size:28px; text-align:center; color:#9ad; margin-top:6px; }
+  .idlewait { font-size:26px; text-align:center; color:#4dd0e1; margin-top:26px; }
+  .hint { font-size:18px; color:#6f93ad; text-align:center; margin-top:14px; }
+  /* 速度表（VELO 式子页面，装在小灰显示程序内） */
+  .speedwrap { text-align:center; }
+  .speedlabel { font-size:22px; letter-spacing:4px; color:#4dd0e1; margin-bottom:4px; }
+  .speednum { font-size:112px; line-height:1; font-weight:800; color:#fff; letter-spacing:1px; }
+  .speedunit { font-size:30px; font-weight:700; color:#00e676; margin-top:2px; }
+  .speedmeta { font-size:22px; line-height:1.4; color:#e8f4ff; margin-top:12px; white-space:pre-wrap; }
+  .speedstatus { font-size:21px; color:#ffb300; margin-top:8px; min-height:28px; }
+  .speedbar { height:14px; border:2px solid rgba(77,208,225,.65); border-radius:999px; overflow:hidden; margin:18px auto 0; max-width:420px; background:rgba(255,255,255,.06); }
+  .speedfill { height:100%; background:#00e676; width:0%; }
+  .speedgrid { display:flex; gap:12px; margin-top:16px; }
+  .speedcell { flex:1; border:2px solid rgba(77,208,225,.45); border-radius:14px; padding:10px 4px 12px; background:rgba(255,255,255,.05); }
+  .speedcell .k { font-size:19px; color:#8fb8d8; letter-spacing:2px; }
+  .speedcell .v { font-size:40px; font-weight:800; color:#fff; line-height:1.15; margin-top:4px; }
+  .speedcell .v small { font-size:20px; color:#9ad; font-weight:700; }
+  .speedcell .v.climb { color:#00e676; }
+  .speedcell .v.sink { color:#ff5252; }
+  /* 工单（店里抬头显示子页面） */
+  .shopwrap { text-align:left; }
+  .shoplabel { font-size:22px; letter-spacing:4px; color:#ffb300; margin-bottom:8px; text-align:center; }
+  .shopdetail { font-size:26px; line-height:1.45; color:#e8f4ff; margin-top:14px; white-space:pre-wrap; border-top:2px solid rgba(255,179,0,.45); padding-top:12px; }
+  .shopask { font-size:25px; line-height:1.4; color:#00e676; margin-top:12px; text-align:center; }
+  .shopfoot { font-size:18px; color:#8fb8d8; margin-top:10px; text-align:center; }
+  /* 对话卡 */
+  .chat { display:flex; flex-direction:column; gap:12px; overflow:hidden; }
+  .msg { max-width:88%; font-size:27px; line-height:1.4; padding:12px 16px; border-radius:16px; white-space:pre-wrap; word-wrap:break-word; }
+  .msg.muse { align-self:flex-start; color:#fff; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.25); border-bottom-left-radius:4px; }
+  .msg.user { align-self:flex-end; color:#4dd0e1; background:rgba(77,208,225,.12); border:1px solid rgba(77,208,225,.55); border-bottom-right-radius:4px; }
+  /* 速度视图时藏起说话框与照片提示，给速度数据腾地方、防重叠 */
+  body.speedmode #sayrow, body.speedmode #uphint { display:none; }
+  /* 底部上传栏 */
+  #bottombar { margin-top:14px; }
+  #uphint { font-size:15px; color:#6f93ad; text-align:center; margin-bottom:10px; }
+  #uprow { display:flex; align-items:center; justify-content:center; gap:10px; }
+  #wakebtn { appearance:none; min-height:52px; padding:10px 20px; font-size:24px; font-weight:700; letter-spacing:2px; color:#04222b; background:#4dd0e1; border:2px solid #4dd0e1; border-radius:12px; cursor:pointer; font-family:inherit; }
+  #wakebtn.focus { box-shadow:0 0 0 3px #fff, 0 0 16px rgba(77,208,225,.9); }
+  #speedbtn { appearance:none; min-height:40px; padding:6px 14px; font-size:19px; font-weight:700; letter-spacing:1px; color:#04222b; background:#00e676; border:2px solid #00e676; border-radius:10px; cursor:pointer; font-family:inherit; }
+  #speedbtn.focus { box-shadow:0 0 0 3px #fff, 0 0 16px rgba(0,230,118,.9); }
+  #shopbtn { appearance:none; min-height:52px; padding:10px 20px; font-size:24px; font-weight:700; letter-spacing:2px; color:#2b1d00; background:#ffb300; border:2px solid #ffb300; border-radius:12px; cursor:pointer; font-family:inherit; }
+  #shopbtn.focus { box-shadow:0 0 0 3px #fff, 0 0 16px rgba(255,179,0,.9); }
+  #wxbtn { appearance:none; min-height:40px; padding:6px 14px; font-size:19px; font-weight:700; letter-spacing:1px; color:#ffffff; background:#07c160; border:2px solid #07c160; border-radius:10px; cursor:pointer; font-family:inherit; }
+  #wxbtn.focus { box-shadow:0 0 0 3px #fff, 0 0 16px rgba(7,193,96,.95); }
+  #upbtn { appearance:none; min-height:52px; padding:10px 20px; font-size:24px; font-weight:700; letter-spacing:2px; color:#4dd0e1; background:rgba(77,208,225,.10); border:2px solid #4dd0e1; border-radius:12px; cursor:pointer; font-family:inherit; }
+  #upbtn.focus { background:rgba(77,208,225,.35); color:#fff; box-shadow:0 0 0 3px #fff, 0 0 16px rgba(77,208,225,.9); }
+  #statusline { min-height:26px; margin-top:8px; text-align:center; font-size:20px; color:#9ad; }
+  #sayrow { display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom:12px; }
+  #say { width:340px; min-height:52px; padding:10px 16px; font-size:23px; color:#fff; background:rgba(255,255,255,.06); border:2px solid rgba(77,208,225,.6); border-radius:12px; font-family:inherit; outline:none; }
+  #say.focus { border-color:#4dd0e1; box-shadow:0 0 0 3px #fff, 0 0 16px rgba(77,208,225,.9); }
+  #say::placeholder { color:#6f93ad; }
+  #saybtn { appearance:none; min-height:52px; padding:10px 24px; font-size:24px; font-weight:700; letter-spacing:2px; color:#04222b; background:#00e676; border:2px solid #00e676; border-radius:12px; cursor:pointer; font-family:inherit; }
+  #saybtn.focus { box-shadow:0 0 0 3px #fff, 0 0 16px rgba(0,230,118,.9); }
+  #statusline span + span { margin-left:14px; }
+  #upstatus.ok, #wakestatus.ok { color:#00e676; }
+  #upstatus.err, #wakestatus.err { color:#ff5252; }
+  .btnicon { width:20px; height:20px; vertical-align:-4px; margin-right:7px; }
+  .idlelogo { text-align:center; margin-bottom:8px; }
+  .idleweather { font-size:27px; text-align:center; color:#bfe3ff; margin-top:16px; }
+  .idleweather b { color:#fff; }
+  .wxsum { font-size:24px; text-align:center; margin-bottom:8px; color:#9ad; }
+  .wxsum .n { color:#ff5252; font-weight:800; }
+  .wxsum .z { color:#00e676; font-weight:700; }
+  .wxdetail { font-size:27px; line-height:1.45; color:#e8f4ff; white-space:pre-wrap; word-wrap:break-word; margin-top:6px; }
+  .wxmore { font-size:19px; color:#6f93ad; text-align:center; padding:3px 0; }
+  .wxpreview { max-height:118px; overflow:hidden; }
+</style>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<script>
+(function(){try{
+var CUR='5.1';
+if(sessionStorage.getItem('upd-checked'))return;
+sessionStorage.setItem('upd-checked','1');
+fetch(location.pathname+'?check='+Date.now(),{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
+var m=t.match(/智能眼镜 v([0-9]+\.[0-9]+)/);
+if(m&&m[1]!==CUR){location.replace(location.pathname+'?v='+m[1]);}
+}).catch(function(){});
+}catch(e){}})();
+</script>
+</head>
+<body>
+<div id="stage">
+  <div id="batt">眼镜 <span id="battg">--%</span> · 手环 <span id="battb">--%</span></div>
+  <div id="conn"><span id="connlabel">离线</span><span id="dot"></span></div>
+  <div id="card"></div>
+  <div id="bottombar">
+    <div id="uprow">
+      <button id="wxbtn" type="button"><svg class="btnicon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.5 4C5.2 4 2.5 6.2 2.5 9c0 1.6.9 3 2.3 3.9L4.2 15l2.2-1.1c.6.2 1.3.3 2.1.3.3 0 .7 0 1-.1-.2-.5-.3-1-.3-1.6 0-3 2.8-5.4 6.3-5.4.4 0 .8 0 1.2.1C15.9 5.3 12.5 4 8.5 4Z" fill="#fff"/><path d="M15.5 8.2c-3 0-5.4 2-5.4 4.4s2.4 4.4 5.4 4.4c.7 0 1.3-.1 1.9-.3l1.9 1-.5-1.8c1.2-.8 2-2 2-3.3 0-2.4-2.4-4.4-5.3-4.4Z" fill="#fff" opacity=".85"/></svg><span class="btnlabel">微信</span></button>
+      <button id="speedbtn" type="button"><svg class="btnicon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 16a8.5 8.5 0 1 1 16 0" stroke="#04222b" stroke-width="2.4" stroke-linecap="round"/><path d="M12 15.5 16 9" stroke="#04222b" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="15.5" r="1.8" fill="#04222b"/><path d="M5.6 12.6h.1M18.3 12.6h.1M12 6.2v.1" stroke="#04222b" stroke-width="2.6" stroke-linecap="round"/></svg><span class="btnlabel">速度表</span></button>
+    </div>
+    <div id="statusline"><span id="wakestatus"></span><span id="upstatus"></span></div>
+  </div>
+</div>
+<script>
+"use strict";
+/* Muse 眼镜显示 — 轮询桥接服务，渲染卡片；Neural Band 映射为方向键 + 回车（捏合确认）。 */
+var BRIDGE = (function(){
+  try {
+    var m = /[?&]bridge=([^&]+)/.exec(location.search);
+    if (m) return decodeURIComponent(m[1]);
+  } catch(e) {}
+  return "https://area51auto.synology.me/glasses-display/bridge.php";
+})();
+var POLL_MS = 2000;
+var state = { card:null, sel:0, btnFocus:"wx", lastOk:0, spokenId:null, weather:null,
+  shop:{ active:false, sel:0, asked:null },
+  wx:{ active:false, sel:0, items:[], updated:null, status:"还没拉取过，捏合刷新", asked:false, open:null, scroll:0 },
+  speed:{ active:false, watchId:null, unit:"kmh", kmh:0, display:0, max:0, dist:0,
+    heading:null, accuracy:null, status:"未启动", last:null, samples:0, motion:null, lastRender:0,
+    altitude:null, altSamples:[], varioMs:null, varioAudio:null, varioAudioT:0,
+    pressureHpa:null, pressureReal:false, pressureSensor:null, soundOn:true, rawHist:[], ticker:null } };
+try { if (typeof localStorage !== "undefined" && localStorage.getItem("museSpeedSound") === "0") state.speed.soundOn = false; } catch(e) {}
+
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+function statusClass(st){
+  if (st === "ok") return "st-ok";
+  if (st === "due") return "st-due";
+  if (st === "warn") return "st-warn";
+  return "st-info";
+}
+function itemsHTML(items, selectable){
+  if (!items || !items.length) return "";
+  var n = items.length, WIN = 6, start = 0;
+  if (selectable && n > WIN) start = Math.max(0, Math.min(state.sel - 2, n - WIN));
+  var end = Math.min(n, start + WIN);
+  var h = "";
+  if (start > 0) h += '<div class="wxmore">▲ 上面还有 '+start+' 条</div>';
+  h += '<ul class="items">';
+  for (var i=start;i<end;i++){
+    var it = items[i] || {};
+    var cls = (selectable && !state.btnFocus && i === state.sel) ? ' class="sel"' : "";
+    h += "<li"+cls+' data-i="'+i+'"><span>'+esc(it.label)+'</span><span class="val '+statusClass(it.status)+'">'+esc(it.value)+"</span></li>";
+  }
+  h += "</ul>";
+  if (end < n) h += '<div class="wxmore">▼ 下面还有 '+(n-end)+' 条</div>';
+  return h;
+}
+function cardHTML(card){
+  if (!card || typeof card !== "object") return idleHTML();
+  var t = card.type || "text";
+  var foot = card.footer ? '<div class="footer">'+esc(card.footer)+"</div>" : "";
+  if (t === "idle") return idleHTML();
+  if (t === "alert"){
+    return '<div class="alertwrap"><div class="kicker">提醒</div><div class="big">'+esc(card.title || card.body || "")+"</div>"+
+      (card.body && card.title ? '<div class="body" style="margin-top:14px">'+esc(card.body)+"</div>" : "")+"</div>"+foot;
+  }
+  if (t === "vehicle"){
+    return '<div class="kicker">车辆</div><div class="plate">'+esc(card.plate || card.title || "")+"</div>"+
+      (card.vehicle ? '<div class="vehname">'+esc(card.vehicle)+"</div>" : "")+
+      (card.ro_status ? '<div class="roline">'+esc(card.ro_status)+"</div>" : "")+
+      itemsHTML(card.items, true)+foot+
+      '<div class="hint">▲▼ 选择 · 捏合确认</div>';
+  }
+  if (t === "list"){
+    return (card.title ? '<h1 class="title">'+esc(card.title)+"</h1>" : "")+
+      itemsHTML(card.items, true)+foot+
+      '<div class="hint">▲▼ 选择 · 捏合确认</div>';
+  }
+  if (t === "chat"){
+    var msgs = card.messages || [];
+    var showMsgs = msgs.slice(-4);
+    var ch = card.title ? '<h1 class="title" style="font-size:34px;margin-bottom:12px">'+esc(card.title)+"</h1>" : "";
+    ch += '<div class="chat">';
+    for (var j=0;j<showMsgs.length;j++){
+      var msg = showMsgs[j] || {};
+      ch += '<div class="msg '+(msg.role === "user" ? "user" : "muse")+'">'+esc(msg.text)+"</div>";
+    }
+    return ch + "</div>" + foot;
+  }
+  /* text（默认） */
+  return (card.title ? '<h1 class="title">'+esc(card.title)+"</h1>" : "")+
+    (card.body ? '<div class="body">'+esc(card.body)+"</div>" : "")+
+    itemsHTML(card.items, false)+foot;
+}
+var LOGO_SVG = '<svg width="88" height="88" viewBox="0 0 512 512" aria-hidden="true"><rect x="8" y="8" width="496" height="496" rx="110" fill="#062a33"/><polygon points="140,210 118,92 228,150" fill="#9aa5ad"/><polygon points="372,210 394,92 284,150" fill="#9aa5ad"/><polygon points="150,188 138,122 205,155" fill="#d8a0a6"/><polygon points="362,188 374,122 307,155" fill="#d8a0a6"/><ellipse cx="256" cy="285" rx="150" ry="140" fill="#9aa5ad"/><ellipse cx="256" cy="367" rx="95" ry="58" fill="#bec6cc"/><rect x="118" y="227" width="120" height="100" rx="34" fill="none" stroke="#4dd0e1" stroke-width="16"/><rect x="274" y="227" width="120" height="100" rx="34" fill="none" stroke="#4dd0e1" stroke-width="16"/><line x1="238" y1="255" x2="274" y2="255" stroke="#4dd0e1" stroke-width="16"/><circle cx="178" cy="277" r="14" fill="#141c21"/><circle cx="334" cy="277" r="14" fill="#141c21"/><polygon points="240,347 272,347 256,367" fill="#d8a0a6"/></svg>';
+function idleHTML(){
+  var d = new Date();
+  function p(n){ return (n<10?"0":"")+n; }
+  var days = ["周日","周一","周二","周三","周四","周五","周六"];
+  return '<div class="idlelogo">'+LOGO_SVG+'</div><div class="idleclock">'+p(d.getHours())+":"+p(d.getMinutes())+"</div>"+
+    '<div class="idledate">'+d.getFullYear()+"年"+(d.getMonth()+1)+"月"+d.getDate()+"日 "+days[d.getDay()]+"</div>"+
+    (state.weather ? '<div class="idleweather">'+state.weather+"</div>" : "")+
+    '<div class="idlewait">等待 Muse…</div>'+
+    '<div class="hint">智能眼镜 v5.1 · ◀▶ 切换按钮 · ▲▼ 选条目 · 捏合确认</div>';
+}
+/* ---------- 天气（待机屏，wttr.in 免钥匙接口，Halifax 固定坐标） ---------- */
+var WX_CODES = {113:"晴",116:"多云",119:"阴",122:"阴",143:"雾",248:"雾",260:"雾",176:"阵雨",263:"毛毛雨",266:"毛毛雨",293:"小雨",296:"小雨",299:"中雨",302:"中雨",305:"大雨",308:"大雨",353:"阵雨",356:"阵雨",359:"大雨",179:"小雪",182:"雨夹雪",185:"雨夹雪",227:"小雪",230:"大雪",281:"冻雨",284:"冻雨",311:"冻雨",314:"冻雨",317:"雨夹雪",320:"小雪",323:"小雪",326:"小雪",329:"中雪",332:"中雪",335:"大雪",338:"大雪",350:"冰粒",362:"雨夹雪",365:"雨夹雪",368:"阵雪",371:"阵雪",374:"冰粒",377:"冰粒",200:"雷阵雨",386:"雷阵雨",389:"雷阵雨",392:"雷阵雪",395:"雷阵雪"};
+function fetchWeather(){
+  fetch("https://wttr.in/Halifax?format=j1", { cache:"no-store" })
+    .then(function(r){ if (!r.ok) throw new Error("http "+r.status); return r.json(); })
+    .then(function(j){
+      var c = j && j.current_condition && j.current_condition[0];
+      var w = j && j.weather && j.weather[0];
+      if (!c) return;
+      var desc = WX_CODES[parseInt(c.weatherCode,10)] || (c.weatherDesc && c.weatherDesc[0] && c.weatherDesc[0].value) || "";
+      var t = "Halifax <b>"+esc(c.temp_C)+"°C</b> "+esc(desc);
+      if (c.FeelsLikeC && c.FeelsLikeC !== c.temp_C) t += " · 体感 "+esc(c.FeelsLikeC)+"°C";
+      if (w) t += " · 今日 "+esc(w.mintempC)+"~"+esc(w.maxtempC)+"°C";
+      state.weather = t;
+      if (!state.card || state.card.type === "idle") render();
+    })
+    .catch(function(){});
+}
+/* ---------- 速度表（内置 VELO 式 HUD，不再单独添加 Web App） ---------- */
+function toRad(deg){ return deg * Math.PI / 180; }
+function haversineM(a, b){
+  var R = 6371000;
+  var dLat = toRad(b.lat - a.lat), dLon = toRad(b.lon - a.lon);
+  var la1 = toRad(a.lat), la2 = toRad(b.lat);
+  var h = Math.sin(dLat/2)*Math.sin(dLat/2) + Math.cos(la1)*Math.cos(la2)*Math.sin(dLon/2)*Math.sin(dLon/2);
+  return 2 * R * Math.asin(Math.min(1, Math.sqrt(h)));
+}
+function bearingDeg(a, b){
+  var y = Math.sin(toRad(b.lon - a.lon)) * Math.cos(toRad(b.lat));
+  var x = Math.cos(toRad(a.lat))*Math.sin(toRad(b.lat)) - Math.sin(toRad(a.lat))*Math.cos(toRad(b.lat))*Math.cos(toRad(b.lon - a.lon));
+  return (Math.atan2(y, x) * 180 / Math.PI + 360) % 360;
+}
+function compassText(deg){
+  if (deg == null || isNaN(deg)) return "方向 --";
+  var dirs = ["北","东北","东","东南","南","西南","西","西北"];
+  return dirs[Math.round(((deg % 360) + 360) % 360 / 45) % 8] + " " + Math.round(deg) + "°";
+}
+function formatSpeedValue(kmh, unit){
+  var v = unit === "mph" ? kmh * 0.621371 : kmh;
+  if (v < 10) return v.toFixed(1);
+  return String(Math.round(v));
+}
+function formatDistance(m){
+  if (m < 1000) return Math.round(m) + " m";
+  return (m/1000).toFixed(2) + " km";
+}
+function formatElapsed(sec){
+  sec = Math.floor(sec);
+  var h = Math.floor(sec/3600), m = Math.floor((sec%3600)/60), ss = sec%60;
+  function p(n){ return (n<10?"0":"")+n; }
+  return h ? h+":"+p(m)+":"+p(ss) : p(m)+":"+p(ss);
+}
+function speedHTML(){
+  var s = state.speed;
+  var unitLabel = s.unit === "mph" ? "mph" : "km/h";
+  var pct = Math.max(0, Math.min(100, s.display / 1.2)); /* 120 km/h 满格 */
+  var elapsed = s.startedAt ? Math.max(0, (Date.now()-s.startedAt)/1000) : 0;
+  var avgKmh = elapsed > 3 ? (s.dist/elapsed)*3.6 : 0;
+  var acc = s.accuracy == null ? "GPS --" : "GPS ±" + Math.round(s.accuracy) + " m";
+  var motion = s.motion == null ? "" : "\n动作 " + s.motion.toFixed(1) + " m/s²";
+  var altTxt = s.altitude == null ? "—" : String(Math.round(s.altitude));
+  var varioCls = "", varioTxt = "—";
+  if (s.varioMs != null) {
+    if (s.varioMs > 0.1) { varioCls = " climb"; varioTxt = "▲" + s.varioMs.toFixed(1); }
+    else if (s.varioMs < -0.1) { varioCls = " sink"; varioTxt = "▼" + Math.abs(s.varioMs).toFixed(1); }
+    else varioTxt = "0.0";
+  }
+  var pressTxt = "—", pressLabel = "气压";
+  if (s.pressureReal && s.pressureHpa != null) pressTxt = s.pressureHpa.toFixed(0);
+  else if (s.altitude != null) { pressTxt = estimatePressure(s.altitude).toFixed(0); pressLabel = "气压·估算"; }
+  return '<div class="speedwrap"><div class="speedlabel">速度传感器 · v5.1</div>'+
+    '<div class="speednum">'+formatSpeedValue(s.display, s.unit)+'</div>'+
+    '<div class="speedunit">'+unitLabel+'</div>'+
+    '<div class="speedbar"><div class="speedfill" style="width:'+pct.toFixed(1)+'%"></div></div>'+
+    '<div class="speedgrid">'+
+      '<div class="speedcell"><div class="k">海拔</div><div class="v">'+altTxt+' <small>m</small></div></div>'+
+      '<div class="speedcell"><div class="k">升降</div><div class="v'+varioCls+'">'+varioTxt+' <small>m/s</small></div></div>'+
+      '<div class="speedcell"><div class="k">'+pressLabel+'</div><div class="v">'+pressTxt+' <small>hPa</small></div></div>'+
+    '</div>'+
+    '<div class="speedmeta">最高 '+formatSpeedValue(s.max, s.unit)+' '+unitLabel+' · 里程 '+formatDistance(s.dist)+'\n平均 '+formatSpeedValue(avgKmh, s.unit)+' '+unitLabel+' · 用时 '+formatElapsed(elapsed)+'\n'+compassText(s.heading)+' · '+acc+motion+'</div>'+
+    '<div class="speedstatus">'+esc(s.status)+(s.permState ? ' · 权限:'+esc(s.permState) : '')+(s.soundOn ? ' · 声音开' : ' · 声音关')+'</div>'+
+    '<div class="hint">'+(s.denied ? '捏合重试授权 · 检查手机 Meta AI 定位权限' : '▲▼ 声音开关 · ◀▶ 单位 · 捏合退出')+'</div></div>';
+}
+function renderSpeedSoon(){
+  var now = Date.now();
+  if (now - state.speed.lastRender < 60) return;
+  state.speed.lastRender = now;
+  render();
+}
+/* 两次 GPS 定位之间按最近加速度外推，让数字立刻跟上、不等下一次定位 */
+function predictSpeed(now){
+  var s = state.speed;
+  var h = s.rawHist;
+  if (!h || !h.length) return;
+  var last = h[h.length-1];
+  var age = (now - last.t) / 1000;
+  if (age < 0) age = 0;
+  var pred = last.kmh;
+  if (h.length >= 2) {
+    var prev = h[h.length-2];
+    var dt = (last.t - prev.t) / 1000;
+    if (dt > 0.2) {
+      var acc = (last.kmh - prev.kmh) / dt; /* km/h 每秒 */
+      if (acc > 10.8) acc = 10.8;
+      if (acc < -10.8) acc = -10.8;
+      pred = last.kmh + acc * Math.min(age, 1.5);
+    }
+  }
+  if (age > 3) pred = Math.max(0, pred * Math.max(0, 1 - (age - 3) / 2)); /* 长时间无定位则衰减到 0 */
+  if (pred < 0) pred = 0;
+  s.display = pred;
+}
+function toggleSpeedSound(){
+  var s = state.speed;
+  s.soundOn = !s.soundOn;
+  try { if (typeof localStorage !== "undefined") localStorage.setItem("museSpeedSound", s.soundOn ? "1" : "0"); } catch(e) {}
+  if (!s.soundOn) varioSilence();
+  speakPlain(s.soundOn ? "声音开" : "声音关");
+  render();
+}
+/* 标准大气公式：由海拔（米）估算气压（hPa），不联网 */
+function estimatePressure(altM){
+  return 1013.25 * Math.pow(1 - 2.25577e-5 * altM, 5.25588);
+}
+/* 升降速率：显示值约 6 秒窗口平滑；声音值约 2 秒窗口 + 0.7 秒指数平滑 */
+function sampleAtAge(now, minAge, maxAge){
+  var arr = state.speed.altSamples, best = null;
+  for (var i = arr.length - 1; i >= 0; i--) {
+    var age = now - arr[i].t;
+    if (age >= minAge && age <= maxAge) { best = arr[i]; break; }
+  }
+  return best;
+}
+function updateVario(now, alt){
+  var s = state.speed;
+  s.altSamples.push({ t: now, alt: alt });
+  while (s.altSamples.length > 2 && now - s.altSamples[0].t > 15000) s.altSamples.shift();
+  var disp = sampleAtAge(now, 2000, 5000);
+  if (disp) {
+    var rawD = (alt - disp.alt) / ((now - disp.t) / 1000);
+    if (Math.abs(rawD) <= 30) s.varioMs = s.varioMs == null ? rawD : s.varioMs * 0.35 + rawD * 0.65;
+  }
+  var aud = sampleAtAge(now, 800, 2000);
+  if (aud) {
+    var rawA = (alt - aud.alt) / ((now - aud.t) / 1000);
+    if (Math.abs(rawA) <= 15) {
+      if (s.varioAudio == null) s.varioAudio = rawA;
+      else {
+        var dtS = Math.max(0.05, (now - s.varioAudioT) / 1000);
+        s.varioAudio += (rawA - s.varioAudio) * (1 - Math.exp(-dtS / 0.35));
+      }
+      s.varioAudioT = now;
+    }
+  }
+}
+/* vario 声音（WebAudio 本地合成）：爬升断续哔哔、微升嗒嗒、下沉连续低音 */
+var varioAC = (typeof window !== "undefined") ? (window.AudioContext || window.webkitAudioContext) : null;
+var varioCtx = null, varioOsc = null, varioGain = null, varioTimer = null;
+var varioSnd = { state:"silent", on:false, beepEnd:0, nextBeep:0 };
+var VARIO_VOL = 0.22;
+function ensureVarioAudio(){
+  if (varioCtx) { if (varioCtx.state === "suspended") varioCtx.resume(); return; }
+  if (!varioAC) return;
+  try {
+    varioCtx = new varioAC();
+    varioOsc = varioCtx.createOscillator();
+    varioOsc.type = "sine";
+    varioOsc.frequency.value = 800;
+    varioGain = varioCtx.createGain();
+    varioGain.gain.value = 0;
+    varioOsc.connect(varioGain);
+    varioGain.connect(varioCtx.destination);
+    varioOsc.start();
+  } catch(e) { varioCtx = null; }
+}
+function varioSilence(){
+  if (varioCtx && varioGain) varioGain.gain.setTargetAtTime(0, varioCtx.currentTime, 0.02);
+  varioSnd.on = false;
+}
+function varioBeep(t, f, period, dur){
+  if (t >= varioSnd.nextBeep) {
+    varioOsc.frequency.setTargetAtTime(f, t, 0.01);
+    varioGain.gain.setTargetAtTime(VARIO_VOL, t, 0.008);
+    varioSnd.beepEnd = t + dur;
+    varioSnd.nextBeep = t + period;
+    varioSnd.on = true;
+  } else if (varioSnd.on && t >= varioSnd.beepEnd) {
+    varioGain.gain.setTargetAtTime(0, varioCtx.currentTime, 0.008);
+    varioSnd.on = false;
+  } else if (varioSnd.on) {
+    varioOsc.frequency.setTargetAtTime(f, t, 0.01);
+  }
+}
+function varioTick(){
+  var s = state.speed;
+  if (!varioCtx || !varioOsc || !s.soundOn || !s.active || s.varioAudio == null) {
+    varioSilence(); varioSnd.state = "silent"; return;
+  }
+  var v = s.varioAudio;
+  if (Math.abs(v) < 0.03) v = 0;
+  var t = varioCtx.currentTime;
+  if (varioSnd.state === "climb" && v < 0.1) varioSnd.state = "silent";
+  if (varioSnd.state === "sniff" && (v <= 0.03 || v > 0.45)) varioSnd.state = "silent";
+  if (v < -1.0) varioSnd.state = "sink";
+  else if (varioSnd.state === "sink" && v > -0.85) varioSnd.state = "silent";
+  if (varioSnd.state !== "sink" && v > 0.3) varioSnd.state = "climb";
+  if (varioSnd.state === "silent" && v > 0.05 && v <= 0.45) varioSnd.state = "sniff";
+  if (varioSnd.state === "sink") {
+    var sf = Math.max(150, Math.min(380, 380 - (Math.abs(v) - 1) * 57));
+    varioOsc.frequency.setTargetAtTime(sf, t, 0.03);
+    varioGain.gain.setTargetAtTime(VARIO_VOL, t, 0.03);
+    varioSnd.on = true;
+  } else if (varioSnd.state === "climb") {
+    var f = Math.min(500 * Math.pow(2, v / 2), 1900);
+    var period = Math.max(0.20, Math.min(0.65, 0.65 - v * 0.09));
+    varioBeep(t, f, period, Math.max(0.06, period * 0.45));
+  } else if (varioSnd.state === "sniff") {
+    varioBeep(t, 400, 0.65, 0.035);
+  } else {
+    varioSilence();
+  }
+}
+function startVarioAudio(){
+  ensureVarioAudio();
+  if (varioTimer) clearInterval(varioTimer);
+  varioTimer = setInterval(varioTick, 40);
+}
+function stopVarioAudio(){
+  if (varioTimer) { clearInterval(varioTimer); varioTimer = null; }
+  varioSilence();
+  varioSnd.state = "silent";
+}
+/* 本机气压传感器（无此硬件/接口时自动回落海拔估算） */
+function startPressureSensor(){
+  var s = state.speed;
+  if (s.pressureSensor || typeof window === "undefined" || !("PressureSensor" in window)) return;
+  try {
+    var ps = new window.PressureSensor({ frequency: 1 });
+    ps.addEventListener("reading", function(){
+      if (typeof ps.pressure === "number" && ps.pressure > 0) {
+        s.pressureHpa = ps.pressure; s.pressureReal = true; renderSpeedSoon();
+      }
+    });
+    ps.addEventListener("error", function(){ s.pressureSensor = null; });
+    ps.start();
+    s.pressureSensor = ps;
+  } catch(e) { s.pressureSensor = null; }
+}
+function stopPressureSensor(){
+  var s = state.speed;
+  if (s.pressureSensor) { try { s.pressureSensor.stop(); } catch(e) {} s.pressureSensor = null; }
+}
+function updateSpeedFromPosition(pos){
+  if (!pos || !pos.coords) return;
+  var s = state.speed;
+  var c = pos.coords;
+  var ts = pos.timestamp || Date.now();
+  var cur = { lat:c.latitude, lon:c.longitude, ts:ts };
+  s.accuracy = (typeof c.accuracy === "number") ? c.accuracy : null;
+  var rawKmh = null;
+  var seg = 0;
+  if (typeof c.speed === "number" && c.speed >= 0) rawKmh = c.speed * 3.6;
+  if (s.last && typeof cur.lat === "number" && typeof cur.lon === "number") {
+    seg = haversineM(s.last, cur);
+    var dt = (ts - s.last.ts) / 1000;
+    if (rawKmh == null && dt > 0.4 && seg >= 0) rawKmh = (seg / dt) * 3.6;
+    if (seg > 3) s.heading = bearingDeg(s.last, cur);
+    if (seg >= 1 && seg <= 150 && (s.accuracy == null || s.accuracy <= 80)) s.dist += seg;
+  }
+  if (typeof c.heading === "number" && !isNaN(c.heading)) s.heading = c.heading;
+  if (typeof c.altitude === "number" && !isNaN(c.altitude)) {
+    s.altitude = c.altitude;
+    updateVario(ts, c.altitude);
+  }
+  if (rawKmh == null || isNaN(rawKmh)) rawKmh = 0;
+  if (rawKmh < 0.5) rawKmh = 0;
+  s.kmh = rawKmh;
+  s.rawHist.push({ t: ts, kmh: rawKmh });
+  while (s.rawHist.length > 4) s.rawHist.shift();
+  /* 极灵敏：显示值几乎跟原始速度走，只留一点平滑防抖；两次定位之间由 predictSpeed 外推 */
+  s.display = s.samples <= 1 ? rawKmh : (s.display * 0.15 + rawKmh * 0.85);
+  if (s.display < 0.4) s.display = 0;
+  if (rawKmh > s.max) s.max = rawKmh;
+  s.samples++;
+  s.last = cur;
+  s.status = "定位中";
+  if (s.active) renderSpeedSoon();
+}
+function onSpeedError(err){
+  var s = state.speed;
+  var code = err && err.code;
+  if (code === 1) {
+    s.denied = true;
+    s.status = "定位被拒绝（码1）· 捏合重试";
+  } else if (code === 2) {
+    s.status = "定位不可用（码2），信号恢复会自动继续";
+    if (s.watchId == null && navigator.geolocation && navigator.geolocation.watchPosition) {
+      s.watchId = navigator.geolocation.watchPosition(updateSpeedFromPosition, onSpeedError, {
+        enableHighAccuracy:true, maximumAge:0, timeout:20000
+      });
+    }
+  } else if (code === 3) {
+    s.status = "定位超时（码3），正在持续搜星";
+    if (s.watchId == null && navigator.geolocation && navigator.geolocation.watchPosition) {
+      s.watchId = navigator.geolocation.watchPosition(updateSpeedFromPosition, onSpeedError, {
+        enableHighAccuracy:true, maximumAge:0, timeout:20000
+      });
+    }
+  } else s.status = "定位出错，捏合重试";
+  if (s.active) render();
+}
+function onDeviceMotion(e){
+  var s = state.speed;
+  if (!s.active || !e) return;
+  var a = e.accelerationIncludingGravity || e.acceleration;
+  if (!a) return;
+  var x = a.x || 0, y = a.y || 0, z = a.z || 0;
+  s.motion = Math.sqrt(x*x + y*y + z*z);
+  renderSpeedSoon();
+}
+var speedMotionBound = false;
+function speakPlain(text){
+  try {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = /[一-鿿]/.test(text) ? "zh-CN" : "en-US";
+      u.rate = 1.0;
+      window.speechSynthesis.speak(u);
+    }
+  } catch(e) {}
+}
+/* 定位请求必须在捏合手势里第一个发出（Meta 官方模式）：
+   先 getCurrentPosition 触发宿主授权，成功后再转 watchPosition 持续更新；
+   运动传感器权限等拿到定位后再请求，避免两个权限请求在同一手势里互相挤掉。 */
+function beginGps(){
+  var s = state.speed;
+  if (typeof navigator === "undefined" || !navigator.geolocation || !navigator.geolocation.getCurrentPosition) {
+    s.status = "这台设备没有定位接口";
+    render();
+    return;
+  }
+  s.denied = false;
+  s.status = "正在请求定位授权…";
+  render();
+  navigator.geolocation.getCurrentPosition(onFirstFix, onSpeedError, {
+    enableHighAccuracy:true, maximumAge:0, timeout:15000
+  });
+  /* 权限状态诊断（显示在状态行，方便真机回报） */
+  try {
+    if (navigator.permissions && navigator.permissions.query) {
+      navigator.permissions.query({ name:"geolocation" }).then(function(p){
+        s.permState = p.state;
+        if (s.active) render();
+      }).catch(function(){});
+    }
+  } catch(e) {}
+}
+function onFirstFix(pos){
+  var s = state.speed;
+  updateSpeedFromPosition(pos);
+  if (s.watchId != null && navigator.geolocation.clearWatch) navigator.geolocation.clearWatch(s.watchId);
+  s.watchId = navigator.geolocation.watchPosition(updateSpeedFromPosition, onSpeedError, {
+    enableHighAccuracy:true, maximumAge:0, timeout:20000
+  });
+  /* 定位通了再请求运动传感器（动作值只是锦上添花） */
+  try {
+    if (typeof DeviceMotionEvent !== "undefined" && typeof DeviceMotionEvent.requestPermission === "function") {
+      DeviceMotionEvent.requestPermission().catch(function(){});
+    }
+  } catch(e) {}
+  try {
+    if (!speedMotionBound && typeof window !== "undefined" && window.addEventListener) {
+      window.addEventListener("devicemotion", onDeviceMotion);
+      speedMotionBound = true;
+    }
+  } catch(e) {}
+  startPressureSensor();
+  render();
+}
+function startSpeed(){
+  var s = state.speed;
+  if (s.active) return;
+  if (state.wx.active) stopWx();
+  blurSay(); /* 同上：别让说话框吞掉捏合 */
+  s.active = true;
+  s.startedAt = Date.now();
+  s.kmh = 0; s.display = 0; s.max = 0; s.dist = 0; s.heading = null; s.accuracy = null;
+  s.altitude = null; s.altSamples = []; s.varioMs = null; s.varioAudio = null; s.varioAudioT = 0;
+  s.pressureHpa = null; s.pressureReal = false; s.denied = false; s.permState = null;
+  s.last = null; s.samples = 0; s.motion = null; s.rawHist = []; s.status = "正在请求定位授权…";
+  state.btnFocus = "speed";
+  ensureVarioAudio(); /* 音频上下文在手势里建好，不弹权限框 */
+  startVarioAudio();
+  if (s.ticker) clearInterval(s.ticker);
+  s.ticker = setInterval(function(){ if (s.active) { predictSpeed(Date.now()); render(); } }, 100); /* 100ms 外推+刷新，数字不滞后 */
+  beginGps();
+  if (s.soundOn) speakPlain("速度传感器打开了");
+}
+function stopSpeed(){
+  var s = state.speed;
+  if (!s.active) return;
+  if (Date.now() - (s.startedAt || 0) < 800) return; /* 防捏合双触发（Enter+click）刚开就关 */
+  s.active = false;
+  s.status = "已退出";
+  if (s.ticker) { clearInterval(s.ticker); s.ticker = null; }
+  stopVarioAudio();
+  stopPressureSensor();
+  try {
+    if (s.watchId != null && typeof navigator !== "undefined" && navigator.geolocation && navigator.geolocation.clearWatch) {
+      navigator.geolocation.clearWatch(s.watchId);
+    }
+  } catch(e) {}
+  s.watchId = null;
+  state.btnFocus = "speed";
+  render();
+}
+function toggleSpeed(){
+  var s = state.speed;
+  if (s.active && s.denied) beginGps();
+  else if (s.active) stopSpeed();
+  else startSpeed();
+}
+/* ---------- 工单（店里抬头显示，装在小灰显示程序内） ---------- */
+var SHOP_ITEMS = [
+  { label:"Equinox HMA950", value:"明早8:00", status:"warn",
+    detail:"RO 20252 油底壳，明早 8:00 Adam 开工。开工前先挪 HTX 524（钥匙明早回来）。开工后给 Bowen 报 ETA。" },
+  { label:"Crosstrek HSA296", value:"待补说明", status:"due",
+    detail:"估价 #22895 已批 $45 检查 + $90 诊断。还欠：故障码书面说明、零件照片、刹车两问答复。无 Bowen 书面批准不开刹车。" },
+  { label:"CX-9 RO 22659", value:"待核实", status:"due",
+    detail:"系统状态 Estimate，整单 $1,630 于 12-01 发给 Drifty，Bowen 未回复。前后刹车已批准、零件 11-24 已到，但系统无技师/工时/完工标记，须核实是否真做完。轮胎估价 $625.50 待授权，系统轮胎数量 3 条疑录入错误，须改 4 条重发。系统车牌 HMX582。" },
+  { label:"RAV4 HHU293", value:"可取车", status:"ok",
+    detail:"RO 22432 机油已做完可取。后刹车件 12-01 已到，状态待确认。" },
+  { label:"周一 MVI ×2", value:"12-07", status:"info",
+    detail:"12 月 7 日：Arun Deep Singh 16:00、Shubhneet 17:00。待确认 MVI 技师覆盖，并向两位客户确认周一时间。" },
+  { label:"轮胎查价", value:"捏合问小灰", status:"info",
+    detail:"捏合后说出轮胎尺寸，小灰查价并推卡回来。正式报价前电话确认 Acceleration Tire 902-403-5051。" }
+];
+function shopHTML(){
+  var sh = state.shop;
+  var h = '<div class="shopwrap"><div class="shoplabel">工单 · 店里抬头显示</div><ul class="items">';
+  for (var i=0;i<SHOP_ITEMS.length;i++){
+    var it = SHOP_ITEMS[i];
+    var cls = (!state.btnFocus && i === sh.sel) ? ' class="sel"' : "";
+    h += "<li"+cls+' data-shop-i="'+i+'"><span>'+esc(it.label)+'</span><span class="val '+statusClass(it.status)+'">'+esc(it.value)+"</span></li>";
+  }
+  h += "</ul>";
+  var cur = SHOP_ITEMS[sh.sel] || SHOP_ITEMS[0];
+  h += '<div class="shopdetail">'+esc(cur.detail)+"</div>";
+  if (sh.asked === cur.label) h += '<div class="shopask">✓ 已收到，正在查「'+esc(cur.label)+'」最新状态，结果马上推回来…</div>';
+  h += '<div class="shopfoot">数据 12月3日晚 · ▲▼ 选择 · 捏合让小灰查最新 · 到底再捏合退出</div></div>';
+  return h;
+}
+function blurSay(){
+  var inp = document.getElementById("say");
+  if (inp && inp.blur) { try { inp.blur(); } catch(e) {} }
+}
+function startShop(){
+  if (state.speed.active) stopSpeed();
+  if (state.wx.active) stopWx();
+  blurSay(); /* 说话框若还占着焦点，捏合的回车会被它吞掉 */
+  state.shop.active = true;
+  state.shop.sel = 0;
+  state.shop.asked = null;
+  state.btnFocus = null;
+  render();
+  speakPlain("工单打开了。第一台 Equinox，明早八点 Adam 开工。");
+}
+function stopShop(){
+  state.shop.active = false;
+  state.btnFocus = "shop";
+  render();
+}
+function toggleShop(){ if (state.shop.active) stopShop(); else startShop(); }
+function askShopItem(){
+  var it = SHOP_ITEMS[state.shop.sel] || SHOP_ITEMS[0];
+  state.shop.asked = it.label;
+  render(); /* 先给镜片一个看得见的回应，别让捏合像没反应 */
+  speakPlain(it.label + "。" + it.detail);
+  setWakeStatus("已让小灰查最新状态…", "");
+  fetch(bridgeURL("event"), {
+    method:"POST",
+    headers:{ "Content-Type":"application/json" },
+    body: JSON.stringify({ type:"dictation", text:"工单页选了「"+it.label+"」，请查这台车/这件事的最新状态并推卡到眼镜。当前页上写的是："+it.detail, ts: Date.now() })
+  })
+    .then(function(r){ if (!r.ok) throw new Error("http "+r.status); fastPoll(); })
+    .catch(function(){ setWakeStatus("发送失败，请重试", "err"); });
+}
+/* ---------- 微信（聊天列表预览中继，小灰从微信网页版拉取后以 channel=wechat 推卡） ---------- */
+var WX_PAGE_LINES = 9;
+function wxLines(text){
+  var out = [];
+  String(text == null ? "" : text).split("\n").forEach(function(seg){
+    var chars = Array.from(seg);
+    if (!chars.length) { out.push(""); return; }
+    for (var i=0;i<chars.length;i+=17) out.push(chars.slice(i, i+17).join(""));
+  });
+  return out.length ? out : ["（没有内容）"];
+}
+function wxHTML(){
+  var wx = state.wx;
+  if (wx.open != null && wx.items[wx.open]) {
+    var it0 = wx.items[wx.open] || {};
+    var lines = wxLines(it0.detail || it0.value || "");
+    var maxScroll = Math.max(0, lines.length - WX_PAGE_LINES);
+    if (wx.scroll > maxScroll) wx.scroll = maxScroll;
+    if (wx.scroll < 0) wx.scroll = 0;
+    var view = lines.slice(wx.scroll, wx.scroll + WX_PAGE_LINES);
+    var h0 = '<div class="shopwrap"><div class="shoplabel">微信 · '+esc(it0.label)+'</div>';
+    h0 += '<div class="wxsum"><span class="val '+statusClass(it0.status)+'">'+esc(it0.value)+"</span></div>";
+    h0 += '<div class="wxdetail">'+view.map(esc).join("\n")+"</div>";
+    if (wx.asked) h0 += '<div class="shopask">✓ 已收到，正在拉取这个会话的最新消息…</div>';
+    h0 += '<div class="shopfoot">▲▼ 滚动（'+(wx.scroll+1)+"-"+(wx.scroll+view.length)+"/"+lines.length+'行）· 捏合返回列表</div></div>';
+    return h0;
+  }
+  var h = '<div class="shopwrap"><div class="shoplabel">微信 · 聊天列表预览</div>';
+  var dueN = 0;
+  for (var k=0;k<(wx.items||[]).length;k++){ if (((wx.items[k]||{}).status) === "due") dueN++; }
+  h += '<div class="wxsum">'+(dueN ? '共 <span class="n">'+dueN+'</span> 条未读' : '<span class="z">暂无未读</span>')+"</div>";
+  if (!wx.items || !wx.items.length) {
+    h += '<div class="shopdetail">'+esc(wx.status || "正在拉取…")+"</div>";
+  } else {
+    var n = wx.items.length, WIN = 5;
+    var start = Math.max(0, Math.min(wx.sel - 2, n - WIN));
+    var end = Math.min(n, start + WIN);
+    if (start > 0) h += '<div class="wxmore">▲ 上面还有 '+start+' 条</div>';
+    h += '<ul class="items">';
+    for (var i=start;i<end;i++){
+      var it = wx.items[i] || {};
+      var cls = (!state.btnFocus && i === wx.sel) ? ' class="sel"' : "";
+      h += "<li"+cls+' data-wx-i="'+i+'"><span>'+esc(it.label)+'</span><span class="val '+statusClass(it.status)+'">'+esc(it.value)+"</span></li>";
+    }
+    h += "</ul>";
+    if (end < n) h += '<div class="wxmore">▼ 下面还有 '+(n-end)+' 条</div>';
+    var cur = wx.items[wx.sel] || wx.items[0];
+    h += '<div class="shopdetail wxpreview">'+esc(cur.detail || cur.value || "")+"</div>";
+  }
+  if (wx.asked) h += '<div class="shopask">✓ 已收到，正在拉取最新消息…</div>';
+  h += '<div class="shopfoot">'+(wx.updated ? "更新 "+esc(wx.updated)+" · " : "")+'▲▼ 选择 · 捏合打开看内容 · 到底再捏合退出</div></div>';
+  return h;
+}
+function openWxItem(i){
+  var it = state.wx.items[i];
+  if (!it) return;
+  state.wx.open = i;
+  state.wx.scroll = 0;
+  state.wx.asked = true;
+  render(); /* 先把已有内容打开，别让捏合像没反应 */
+  fetch(bridgeURL("event"), {
+    method:"POST",
+    headers:{ "Content-Type":"application/json" },
+    body: JSON.stringify({ type:"dictation", text:"眼镜微信页打开了会话「"+(it.label||"")+"」，请拉取这个会话最近的消息内容，以 channel=wechat 的 list 卡推回眼镜，该会话的 detail 写全最近几条消息原文。", ts: Date.now() })
+  })
+    .then(function(r){ if (!r.ok) throw new Error("http "+r.status); fastPoll(); })
+    .catch(function(){ state.wx.asked = false; render(); });
+}
+function requestWxRefresh(){
+  state.wx.asked = true;
+  render(); /* 先给镜片一个看得见的回应 */
+  fetch(bridgeURL("event"), {
+    method:"POST",
+    headers:{ "Content-Type":"application/json" },
+    body: JSON.stringify({ type:"dictation", text:"眼镜微信页请求刷新：请拉取微信聊天列表最新预览，以 channel=wechat 的 list 卡推回眼镜；每个会话的 detail 写上最近几条消息内容，方便在眼镜上打开看。", ts: Date.now() })
+  })
+    .then(function(r){ if (!r.ok) throw new Error("http "+r.status); fastPoll(); })
+    .catch(function(){ state.wx.asked = false; state.wx.status = "刷新请求发送失败，请重试"; render(); });
+}
+function startWx(){
+  if (state.speed.active) stopSpeed();
+  if (state.shop.active) stopShop();
+  blurSay();
+  state.wx.active = true;
+  state.wx.sel = 0;
+  state.wx.open = null;
+  state.wx.scroll = 0;
+  state.btnFocus = null;
+  render();
+  speakPlain("微信打开了，正在拉取最新消息。");
+  requestWxRefresh();
+}
+function stopWx(){
+  state.wx.active = false;
+  state.wx.open = null;
+  state.wx.scroll = 0;
+  state.btnFocus = "wx";
+  render();
+}
+function toggleWx(){ if (state.wx.active) stopWx(); else startWx(); }
+function speak(card){
+  if (!card || !card.speak) return;
+  var text = card.speak_text || ((card.title||"") + ". " + (card.body||""));
+  text = String(text).trim();
+  if (!text) return;
+  try {
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+      var u = new SpeechSynthesisUtterance(text);
+      u.lang = /[一-鿿]/.test(text) ? "zh-CN" : "en-US";
+      u.rate = 1.0;
+      window.speechSynthesis.speak(u);
+    }
+  } catch(e) {}
+}
+function syncFocus(){
+  var w = document.getElementById("wakebtn");
+  var u = document.getElementById("upbtn");
+  var sp = document.getElementById("speedbtn");
+  var shb = document.getElementById("shopbtn");
+  var s = document.getElementById("saybtn");
+  var inp = document.getElementById("say");
+  if (w) w.className = state.btnFocus === "wake" ? "focus" : "";
+  if (u) u.className = state.btnFocus === "upload" ? "focus" : "";
+  if (sp) { sp.className = state.btnFocus === "speed" ? "focus" : ""; var spl = sp.querySelector ? sp.querySelector(".btnlabel") : null; if (spl) spl.textContent = state.speed.active ? "退出速度" : "速度表"; }
+  if (shb) { shb.className = state.btnFocus === "shop" ? "focus" : ""; shb.textContent = state.shop.active ? "退出工单" : "工单"; }
+  var wxb = document.getElementById("wxbtn");
+  if (wxb) { wxb.className = state.btnFocus === "wx" ? "focus" : ""; var wxl = wxb.querySelector ? wxb.querySelector(".btnlabel") : null; if (wxl) wxl.textContent = state.wx.active ? "退出微信" : "微信"; }
+  if (s) s.className = state.btnFocus === "say" ? "focus" : "";
+  if (inp) inp.className = state.btnFocus === "say" ? "focus" : "";
+}
+function render(){
+  var el = document.getElementById("card");
+  if (el) el.innerHTML = state.speed.active ? speedHTML() : (state.shop.active ? shopHTML() : (state.wx.active ? wxHTML() : cardHTML(state.card)));
+  if (document.body) document.body.className = state.speed.active ? "speedmode" : "";
+  syncFocus();
+}
+function setConn(ok){
+  if (ok) state.lastOk = Date.now();
+  var dot = document.getElementById("dot");
+  var lab = document.getElementById("connlabel");
+  var fresh = state.lastOk > 0 && (Date.now() - state.lastOk) < 6000;
+  if (dot) dot.className = fresh ? "ok" : "";
+  if (lab) lab.textContent = fresh ? "已连接" : "离线";
+}
+function handlePayload(card){
+  if (!card || typeof card !== "object") return;
+  if (card.channel === "wechat") { /* 微信中继卡：只更新微信页数据，不顶掉当前卡片 */
+    var wxNew = !state.wx.cardId || state.wx.cardId !== card.id;
+    state.wx.cardId = card.id || null;
+    state.wx.items = card.items || [];
+    state.wx.updated = card.updated || null;
+    state.wx.status = card.status_text || state.wx.status;
+    if (state.wx.sel >= state.wx.items.length) state.wx.sel = Math.max(0, state.wx.items.length-1);
+    if (state.wx.open != null && state.wx.open >= state.wx.items.length) state.wx.open = state.wx.items.length ? state.wx.items.length-1 : null;
+    state.wx.asked = false;
+    if (wxNew && card.speak && state.spokenId !== card.id) { state.spokenId = card.id; speak(card); }
+    render();
+    return;
+  }
+  var isNew = !state.card || state.card.id !== card.id;
+  state.card = card;
+  if (isNew) {
+    state.sel = 0;
+    if (card.type === "alert" && state.speed.active) stopSpeed(); /* 提醒卡打断速度表 */
+    if (card.type === "alert" && state.shop.active) stopShop(); /* 提醒卡打断工单页 */
+    if (card.type === "alert" && state.wx.active) stopWx(); /* 提醒卡打断微信页 */
+    if (state.shop.active && card.type !== "idle") stopShop(); /* 小灰的新卡（查单回复）优先显示 */
+    if (!state.speed.active && !state.shop.active && !state.wx.active) state.btnFocus = card.type === "idle" ? "wx" : null; /* 待机屏默认高亮「微信」 */
+    setWakeStatus("", "");
+    if (card.speak && state.spokenId !== card.id) { state.spokenId = card.id; speak(card); }
+  }
+  render();
+}
+function poll(){
+  var url = BRIDGE + (BRIDGE.indexOf("?")>=0 ? "&" : "?") + "action=get&_=" + Date.now();
+  fetch(url, { cache:"no-store" })
+    .then(function(r){ if (!r.ok) throw new Error("http "+r.status); return r.json(); })
+    .then(function(j){ setConn(true); if (j && j.payload) handlePayload(j.payload); else if (j && j.type) handlePayload(j); })
+    .catch(function(){ setConn(false); /* 取不到就保留上一张卡 */ });
+}
+function postEvent(ev){
+  try {
+    fetch(BRIDGE + (BRIDGE.indexOf("?")>=0 ? "&" : "?") + "action=event", {
+      method:"POST",
+      headers:{ "Content-Type":"application/json" },
+      body: JSON.stringify(ev)
+    }).catch(function(){});
+  } catch(e) {}
+}
+function selectableCount(){
+  var c = state.card;
+  if (c && (c.type === "list" || c.type === "vehicle") && c.items) return c.items.length;
+  return 0;
+}
+function onKey(e){
+  var n = selectableCount();
+  if (state.speed.active) {
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+      state.speed.unit = state.speed.unit === "kmh" ? "mph" : "kmh";
+      render();
+    } else if (e.key === "Enter") {
+      if (state.speed.denied) beginGps(); /* 被拒时捏合=重试授权 */
+      else stopSpeed();
+    } else if (e.key === "Escape") {
+      state.speed.startedAt = 0; /* Escape 强制退出，不受防双触发限制 */
+      stopSpeed();
+    } else if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      state.btnFocus = "speed";
+      toggleSpeedSound();
+    }
+    e.preventDefault();
+    return;
+  }
+  if (state.shop.active) {
+    var sn = SHOP_ITEMS.length;
+    if (e.key === "ArrowDown") {
+      if (!state.btnFocus) {
+        if (state.shop.sel < sn-1) state.shop.sel++;
+        else state.btnFocus = "shop"; /* 到底，再往下到「退出工单」 */
+      }
+      render();
+    } else if (e.key === "ArrowUp") {
+      if (state.btnFocus === "shop") { state.btnFocus = null; state.shop.sel = sn-1; }
+      else state.shop.sel = Math.max(0, state.shop.sel-1);
+      render();
+    } else if (e.key === "Enter") {
+      if (state.btnFocus === "shop") stopShop();
+      else askShopItem();
+    } else if (e.key === "Escape") {
+      stopShop();
+    }
+    e.preventDefault();
+    return;
+  }
+  if (state.wx.active) {
+    var wn = state.wx.items.length;
+    if (state.wx.open != null) {
+      var wlines = wxLines((state.wx.items[state.wx.open]||{}).detail || "");
+      var wmax = Math.max(0, wlines.length - WX_PAGE_LINES);
+      if (e.key === "ArrowDown") { state.wx.scroll = Math.min(wmax, state.wx.scroll + 4); render(); }
+      else if (e.key === "ArrowUp") { state.wx.scroll = Math.max(0, state.wx.scroll - 4); render(); }
+      else if (e.key === "Enter" || e.key === "Escape") { state.wx.open = null; state.wx.scroll = 0; render(); }
+      e.preventDefault();
+      return;
+    }
+    if (e.key === "ArrowDown") {
+      if (!state.btnFocus) {
+        if (wn && state.wx.sel < wn-1) state.wx.sel++;
+        else state.btnFocus = "wx"; /* 到底，再往下到「退出微信」 */
+      }
+      render();
+    } else if (e.key === "ArrowUp") {
+      if (state.btnFocus === "wx") { state.btnFocus = null; state.wx.sel = Math.max(0, wn-1); }
+      else state.wx.sel = Math.max(0, state.wx.sel-1);
+      render();
+    } else if (e.key === "Enter") {
+      if (state.btnFocus === "wx") stopWx();
+      else if (wn) openWxItem(state.wx.sel);
+    } else if (e.key === "Escape") {
+      stopWx();
+    }
+    e.preventDefault();
+    return;
+  }
+  if (e.key === "ArrowRight") {
+    if (!state.btnFocus) state.btnFocus = "wx";
+    else if (state.btnFocus === "wx") state.btnFocus = "speed";
+    render();
+    e.preventDefault();
+  }
+  else if (e.key === "ArrowLeft") {
+    if (!state.btnFocus) state.btnFocus = "wx";
+    else if (state.btnFocus === "speed") state.btnFocus = "wx";
+    render();
+    e.preventDefault();
+  }
+  else if (e.key === "ArrowDown") {
+    if (!state.btnFocus) {
+      if (n && state.sel < n-1) state.sel++;
+      else state.btnFocus = "wx"; /* 条目到底，再往下进入按钮行，左右切换 */
+    }
+    render();
+    e.preventDefault();
+  }
+  else if (e.key === "ArrowUp") {
+    if (state.btnFocus) { state.btnFocus = null; state.sel = Math.max(0, n-1); }
+    else if (n) state.sel = Math.max(0, state.sel-1);
+    render();
+    e.preventDefault();
+  }
+  else if (e.key === "Enter") {
+    if (state.btnFocus === "wx") startWx();
+    else if (state.btnFocus === "speed") startSpeed();
+    else if (n) {
+      postEvent({ type:"select", card_id: state.card.id || null, index: state.sel,
+                  label: (state.card.items[state.sel]||{}).label || null, ts: Date.now() });
+    }
+    e.preventDefault();
+  }
+}
+/* ---------- 唤醒小灰 ---------- */
+function setWakeStatus(txt, cls){
+  var el = document.getElementById("wakestatus");
+  if (el) { el.textContent = txt; el.className = cls || ""; }
+}
+function fastPoll(){
+  /* 呼叫成功后加速轮询：立刻拉一次，之后每 1 秒一次、共 10 秒，尽快接到回复卡 */
+  poll();
+  var count = 0;
+  var iv = setInterval(function(){ count++; poll(); if (count >= 10) clearInterval(iv); }, 1000);
+}
+function wakeMuse(){
+  setWakeStatus("小灰在，说吧…", "");
+  focusSay();
+  fetch(bridgeURL("event"), {
+    method:"POST",
+    headers:{ "Content-Type":"application/json" },
+    body: JSON.stringify({ type:"wake", ts: Date.now() })
+  })
+    .then(function(r){ if (!r.ok) throw new Error("http "+r.status); fastPoll(); })
+    .catch(function(){ setWakeStatus("呼叫失败，请重试", "err"); });
+}
+/* ---------- 说话（眼镜听写/手写输入） ---------- */
+function focusSay(){
+  state.btnFocus = "say";
+  syncFocus();
+  var inp = document.getElementById("say");
+  if (inp) { try { inp.focus(); } catch(e) {} }
+}
+function sendSay(){
+  var inp = document.getElementById("say");
+  var text = inp ? (inp.value || "").trim() : "";
+  if (!text) { setWakeStatus("先说句话再发送", "err"); focusSay(); return; }
+  setWakeStatus("已发送，小灰处理中…", "");
+  fetch(bridgeURL("event"), {
+    method:"POST",
+    headers:{ "Content-Type":"application/json" },
+    body: JSON.stringify({ type:"dictation", text: text, ts: Date.now() })
+  })
+    .then(function(r){
+      if (!r.ok) throw new Error("http "+r.status);
+      if (inp) inp.value = "";
+      fastPoll();
+    })
+    .catch(function(){ setWakeStatus("发送失败，请重试", "err"); });
+}
+/* ---------- 照片上传 ---------- */
+var UPLOAD_TOKEN = "f35f00d331d06def9cc15952dce20839";
+function bridgeURL(action){
+  return BRIDGE + (BRIDGE.indexOf("?")>=0 ? "&" : "?") + "action=" + action;
+}
+function setUpStatus(txt, cls){
+  var el = document.getElementById("upstatus");
+  if (el) { el.textContent = txt; el.className = cls || ""; }
+}
+function openPicker(){
+  /* 文件选择框按需动态创建，页面里不留隐藏控件。
+     眼镜浏览器打不开文件选择框：超时没选到文件就给出手机上传指引并通知小灰。 */
+  var inp = document.createElement("input");
+  inp.type = "file";
+  inp.accept = "image/*";
+  inp.style.display = "none";
+  document.body.appendChild(inp);
+  var picked = false;
+  inp.addEventListener("change", function(){
+    picked = true;
+    if (inp.files && inp.files[0]) uploadPhoto(inp.files[0]);
+    setTimeout(function(){ if (inp.parentNode) inp.parentNode.removeChild(inp); }, 0);
+  });
+  inp.click();
+  setTimeout(function(){
+    if (picked) return;
+    if (inp.parentNode) inp.parentNode.removeChild(inp);
+    setUpStatus("眼镜上选不了照片，请在手机上上传", "err");
+    try {
+      var u = new SpeechSynthesisUtterance("眼镜上选不了照片。拍完照后，打开手机上的同一页面上传，或者直接在 Muse 聊天里发给我。");
+      u.lang = "zh-CN";
+      window.speechSynthesis.speak(u);
+    } catch(e) {}
+    postEvent({ type:"photo_request", ts: Date.now() });
+  }, 3000);
+}
+function downscale(file, cb){
+  /* 大图先缩到长边 2048 以内再传；任何一步失败就传原图 */
+  try {
+    if (!/^image\//.test(file.type || "") || file.type === "image/gif") { cb(file, file.name); return; }
+    var url = URL.createObjectURL(file);
+    var img = new Image();
+    img.onload = function(){
+      try {
+        var w = img.naturalWidth, h = img.naturalHeight, MAX = 2048;
+        if (!w || !h || Math.max(w,h) <= MAX) { URL.revokeObjectURL(url); cb(file, file.name); return; }
+        var sc = MAX / Math.max(w,h);
+        var cv = document.createElement("canvas");
+        cv.width = Math.round(w*sc); cv.height = Math.round(h*sc);
+        cv.getContext("2d").drawImage(img, 0, 0, cv.width, cv.height);
+        URL.revokeObjectURL(url);
+        var type = file.type === "image/png" ? "image/png" : "image/jpeg";
+        if (cv.toBlob) {
+          cv.toBlob(function(blob){
+            if (blob) cb(blob, (file.name || "photo").replace(/\.[^.]+$/, "") + (type === "image/png" ? ".png" : ".jpg"));
+            else cb(file, file.name);
+          }, type, 0.92);
+        } else cb(file, file.name);
+      } catch(e2) { cb(file, file.name); }
+    };
+    img.onerror = function(){ URL.revokeObjectURL(url); cb(file, file.name); };
+    img.src = url;
+  } catch(e) { cb(file, file.name); }
+}
+function uploadPhoto(file){
+  setUpStatus("上传中…", "");
+  downscale(file, function(blob, name){
+    var fd = new FormData();
+    fd.append("photo", blob, name || "photo.jpg");
+    fetch(bridgeURL("upload"), { method:"POST", headers:{ "X-Upload-Token": UPLOAD_TOKEN }, body: fd })
+      .then(function(r){
+        return r.json().then(function(j){ return { httpOk:r.ok, j:j }; }, function(){ return { httpOk:r.ok, j:null }; });
+      })
+      .then(function(res){
+        if (res.httpOk && res.j && res.j.ok) setUpStatus("上传成功", "ok");
+        else setUpStatus("上传失败，请重试", "err");
+      })
+      .catch(function(){ setUpStatus("上传失败，请重试", "err"); });
+  });
+}
+/* ---------- 电量（左上角小字：眼镜走 Battery Status API，手环 Meta 未向 Web App 开放电量接口，先留位） ---------- */
+function setBatt(elId, pct, charging){
+  var el = document.getElementById(elId);
+  if (!el) return;
+  if (pct == null || isNaN(pct)) { el.textContent = "--%"; el.className = ""; return; }
+  el.textContent = Math.round(pct) + "%" + (charging ? "充" : "");
+  el.className = pct <= 20 ? "low" : "";
+}
+function initBattery(){
+  try {
+    if (typeof navigator !== "undefined" && navigator.getBattery) {
+      navigator.getBattery().then(function(b){
+        function upd(){ setBatt("battg", b.level * 100, b.charging); }
+        upd();
+        if (b.addEventListener) { b.addEventListener("levelchange", upd); b.addEventListener("chargingchange", upd); }
+      }).catch(function(){});
+    }
+  } catch(e) {}
+}
+function start(){
+  render();
+  initBattery();
+  poll();
+  fetchWeather();
+  setInterval(fetchWeather, 15*60*1000);
+  setInterval(poll, POLL_MS);
+  setInterval(function(){ if (!state.card || state.card.type === "idle") render(); setConn(false); }, 1000);
+  document.addEventListener("keydown", onKey);
+  document.addEventListener("click", function(e){
+    var sli = e.target && e.target.closest ? e.target.closest("li[data-shop-i]") : null;
+    if (sli && state.shop.active) { state.shop.sel = parseInt(sli.getAttribute("data-shop-i"),10) || 0; state.btnFocus = null; render(); return; }
+    var wli = e.target && e.target.closest ? e.target.closest("li[data-wx-i]") : null;
+    if (wli && state.wx.active) { var wi = parseInt(wli.getAttribute("data-wx-i"),10) || 0; state.wx.sel = wi; state.btnFocus = null; openWxItem(wi); return; }
+    var li = e.target && e.target.closest ? e.target.closest("li[data-i]") : null;
+    if (li) { state.sel = parseInt(li.getAttribute("data-i"),10) || 0; state.btnFocus = null; render(); }
+  });
+  var wakebtn = document.getElementById("wakebtn");
+  if (wakebtn) wakebtn.addEventListener("click", function(){ state.btnFocus = "wake"; syncFocus(); wakeMuse(); });
+  var speedbtn = document.getElementById("speedbtn");
+  if (speedbtn) speedbtn.addEventListener("click", function(){ state.btnFocus = "speed"; syncFocus(); toggleSpeed(); });
+  var shopbtn = document.getElementById("shopbtn");
+  if (shopbtn) shopbtn.addEventListener("click", function(){ state.btnFocus = "shop"; syncFocus(); toggleShop(); });
+  var wxbtn = document.getElementById("wxbtn");
+  if (wxbtn) wxbtn.addEventListener("click", function(){ state.btnFocus = "wx"; syncFocus(); toggleWx(); });
+  var saybtn = document.getElementById("saybtn");
+  if (saybtn) saybtn.addEventListener("click", function(){ state.btnFocus = "say"; syncFocus(); sendSay(); });
+  var sayinp = document.getElementById("say");
+  if (sayinp) {
+    sayinp.addEventListener("click", function(){ state.btnFocus = "say"; syncFocus(); });
+    sayinp.addEventListener("keydown", function(e){
+      if (e.key === "Enter") {
+        if (state.shop.active) { if (state.btnFocus === "shop") stopShop(); else askShopItem(); }
+        else if (state.wx.active) { if (state.wx.open != null) { state.wx.open = null; state.wx.scroll = 0; render(); } else if (state.btnFocus === "wx") stopWx(); else if (state.wx.items.length) openWxItem(state.wx.sel); }
+        else if (state.speed.active) { if (state.speed.denied) beginGps(); else stopSpeed(); }
+        else sendSay();
+        e.preventDefault(); e.stopPropagation();
+      }
+    });
+    sayinp.addEventListener("input", function(){
+      if (sayinp.value.trim()) setWakeStatus("说好了就捏合一下发送", "");
+    });
+  }
+  var upbtn = document.getElementById("upbtn");
+  if (upbtn) upbtn.addEventListener("click", function(){ state.btnFocus = "upload"; syncFocus(); openPicker(); });
+}
+if (typeof document !== "undefined" && document.getElementById && document.getElementById("card")) {
+  start();
+}
+/* 供本地测试用 */
+if (typeof window !== "undefined") {
+  window.__museDisplay = { handlePayload:handlePayload, cardHTML:cardHTML, onKey:onKey, state:state, postEvent:postEvent, render:render,
+    startSpeed:startSpeed, stopSpeed:stopSpeed, toggleSpeed:toggleSpeed, speedHTML:speedHTML,
+    startShop:startShop, stopShop:stopShop, toggleShop:toggleShop, shopHTML:shopHTML, SHOP_ITEMS:SHOP_ITEMS,
+    startWx:startWx, stopWx:stopWx, toggleWx:toggleWx, wxHTML:wxHTML, requestWxRefresh:requestWxRefresh, openWxItem:openWxItem, wxLines:wxLines,
+    fetchWeather:fetchWeather, formatElapsed:formatElapsed, toggleSpeedSound:toggleSpeedSound, predictSpeed:predictSpeed,
+    updateSpeedFromPosition:updateSpeedFromPosition, haversineM:haversineM, bearingDeg:bearingDeg, formatSpeedValue:formatSpeedValue };
+}
+</script>
+</body>
+</html>
